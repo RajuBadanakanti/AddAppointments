@@ -1,0 +1,251 @@
+/* Write your CSS here */
+@media screen and (min-width: 768px) {
+  .bg-container {
+    background-image: linear-gradient(to top, #9796f0, #fbc7d4);
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .white-card-container {
+    background-color: #ffffff;
+    width: 90%;
+    padding: 40px;
+    border: 0px solid;
+    border-radius: 10px;
+  }
+  .text-container {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+  }
+  .heading {
+    color: #171f46;
+    font-family: 'roboto';
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+  .lable {
+    color: #b5b7c4;
+    font-size: 18px;
+    font-family: 'roboto';
+  }
+  .title-input {
+    height: 50px;
+    padding: 10px;
+    color: #171f46;
+    font-size: 18px;
+    font-family: 'roboto';
+    border: 2px solid #b5b7c4;
+    border-radius: 5px;
+
+    margin-top: 10px;
+    margin-bottom: 30px;
+  }
+  .date-input {
+    height: 50px;
+    padding: 10px;
+    color: #171f46;
+    font-size: 18px;
+    font-family: 'roboto';
+    border: 2px solid #b5b7c4;
+    border-radius: 5px;
+
+    margin-top: 10px;
+    margin-bottom: 30px;
+  }
+  .add-btn {
+    background-color: #8b5cf6;
+    height: 40px;
+    width: 60px;
+    font-size: 15px;
+    font-family: 'roboto';
+    color: #ffffff;
+    cursor: pointer;
+
+    border: 0px solid;
+    border-radius: 10px;
+  }
+  .image {
+    width: 45%;
+  }
+  .text-img-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+  }
+  .break-line {
+    border-top: solid;
+    color: #b5b7c4;
+  }
+  .mini-heading {
+    color: #171f46;
+    font-family: 'roboto';
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+  .bottom-text-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .stared-btn {
+    height: 25px;
+    width: 90px;
+    background-color: transparent;
+    border: 2px solid #9796f0;
+    border-radius: 20px;
+    color: #8b5cf6;
+    font-family: 'roboto';
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .active-stared-btn {
+    background-color: #8b5cf6;
+    color: #ffffff;
+  }
+  .ul-list-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+}
+
+/* small devices >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>*/
+@media screen and (max-width: 767px) {
+  .bg-container {
+    background-image: linear-gradient(to top, #9796f0, #fbc7d4);
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  .white-card-container {
+    background-color: #ffffff;
+    width: 90%;
+    padding: 10px;
+    border: 0px solid;
+    border-radius: 10px;
+    margin: 0;
+  }
+  .text-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+  }
+  .heading {
+    color: #171f46;
+    font-family: 'roboto';
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  .lable {
+    color: #b5b7c4;
+    font-size: 12px;
+    font-family: 'roboto';
+  }
+  .title-input {
+    height: 36px;
+    padding-left: 8px;
+    padding: 6px;
+    color: #171f46;
+    font-size: 12px;
+    font-family: 'roboto';
+    border: 2px solid #b5b7c4;
+    border-radius: 5px;
+
+    margin-top: 10px;
+    margin-bottom: 30px;
+  }
+  .date-input {
+    height: 36px;
+    padding-left: 8px;
+    padding: 6px;
+    color: #171f46;
+    font-size: 12px;
+    font-family: 'roboto';
+    border: 2px solid #b5b7c4;
+    border-radius: 5px;
+
+    margin-top: 10px;
+    margin-bottom: 30px;
+  }
+  .add-btn {
+    background-color: #8b5cf6;
+    height: 30px;
+    width: 52px;
+    font-size: 12px;
+    font-family: 'roboto';
+    color: #ffffff;
+    cursor: pointer;
+
+    border: 0px solid;
+    border-radius: 10px;
+  }
+  .image {
+    width: 45%;
+    display: none;
+  }
+  .text-img-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+  }
+  .break-line {
+    border-top: solid;
+    color: #b5b7c4;
+  }
+  .mini-heading {
+    color: #171f46;
+    font-family: 'roboto';
+    font-size: 12px;
+  }
+  .bottom-text-container {
+    margin-top: 10px;
+    margin: 1px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .stared-btn {
+    height: 15px;
+    width: 60px;
+    background-color: transparent;
+    border: 2px solid #9796f0;
+    border-radius: 20px;
+    color: #8b5cf6;
+    font-family: 'roboto';
+    font-size: 8px;
+    cursor: pointer;
+  }
+  .active-stared-btn {
+    background-color: #8b5cf6;
+    color: #ffffff;
+  }
+  .ul-list-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 0;
+  }
+}

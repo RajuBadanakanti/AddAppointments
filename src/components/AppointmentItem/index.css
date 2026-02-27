@@ -1,0 +1,95 @@
+/* Write your CSS here */
+/* Write your CSS here */
+@media screen and (min-widh: 768px) {
+  .list-items {
+    list-style-type: none;
+    width:295%;
+    border: 1px solid #a2a8d3;
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 30px;
+    margin-left: 12;
+    margin-right: 12px;
+  }
+  .user-title {
+    font-family: 'roboto';
+    color: #171f46;
+    font-size: 20px;
+    font-weight: 550px;
+  }
+  .appoint-date {
+    font-family: 'roboto';
+    color: #171f46;
+    font-size: 16px;
+    font-weight: 500px;
+    margin: 0;
+  }
+  .star-btn {
+    background-color: transparent;
+    padding: 0;
+    cursor: pointer;
+    border: 0px solid;
+    outline: none;
+  }
+  .star-fev-img {
+    height: 30px;
+    width: 30px;
+  }
+
+  .title-fevstar-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+}
+
+/* Small Device >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> */
+
+@media screen and (max-width: 767px) {
+  .list-items {
+    list-style-type: none;
+    width:100%;
+    border: 1px solid #a2a8d3;
+    border-radius: 16px;
+    padding: 15px;
+    margin-bottom: 30px;
+    margin-left: 10;
+    margin-right: 1px;
+  }
+  .user-title {
+    font-family: 'roboto';
+    color: #171f46;
+    font-size: 14px;
+    font-weight: 555px;
+  }
+  .appoint-date {
+    font-family: 'roboto';
+    color: #171f46;
+    font-size: 10px;
+    font-weight: 500px;
+    margin: 0;
+  }
+  .star-btn {
+    background-color: transparent;
+    padding: 0;
+    cursor: pointer;
+    border: 0px solid;
+    outline: none;
+  }
+  .star-fev-img {
+    height: 20px;
+    width: 20px;
+  }
+
+  .title-fevstar-container {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+}
